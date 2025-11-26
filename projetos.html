@@ -3,58 +3,69 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Sobre Mim — Lorrane Alves</title>
+  <title>Projetos — Lorrane Alves</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="page-sobre">
+<body class="page-projetos">
   <header class="navbar" role="banner">
     <div class="nav-inner container">
       <a class="logo" href="index.html">Lorrane Alves</a>
-      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menu"><span class="hamb"></span></button>
+      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="hamb"></span>
+      </button>
       <nav id="nav-menu" class="nav-menu" role="navigation">
-        <a href="index.html" data-link>Home</a>
-        <a href="sobre.html" data-link>Sobre</a>
-        <a href="projetos.html" data-link>Projetos</a>
-        <a href="contato.html" data-link>Contato</a>
+        <a href="index.html" class="nav-link" data-link>Home</a>
+        <a href="sobre.html" class="nav-link" data-link>Sobre</a>
+        <a href="projetos.html" class="nav-link" data-link>Projetos</a>
+        <a href="contato.html" class="nav-link" data-link>Contato</a>
       </nav>
     </div>
   </header>
 
   <main class="main container">
-    <section class="sobre-wrapper reveal">
-      <h1 class="page-title">Sobre mim</h1>
-      <div class="sobre-container">
-        <div class="sobre-foto">
-          <img src="img/img.jpg" alt="Lorrane Alves">
-          <span class="foto-label">LORRANE • 2025</span>
-        </div>
-
-        <div class="sobre-texto">
-          <p>Olá! Sou <strong>Lorrane Alves Passos</strong>, tenho 32 anos e estou em transição para a área de tecnologia. Minha primeira graduação foi em Fonoaudiologia, mas atualmente meu foco é totalmente voltado ao desenvolvimento e à programação.</p>
-
-          <p>Hoje curso <strong>Análise e Desenvolvimento de Sistemas</strong>, com foco em <strong>Back-end em Python</strong>. Faço cursos complementares (Udemy e outros) e participo de projetos práticos envolvendo APIs e automações.</p>
-
-          <p>Também atuei como voluntária na <strong>OBR — Olimpíada Brasileira de Robótica</strong> (níveis 0 e 1), onde aprendi lógica, trabalho em equipe e métodos de ensino.</p>
-
-          <p>Estou em evolução constante como estudante e desenvolvedora, aprendendo dia após dia com dedicação e curiosidade.</p>
-        </div>
-      </div>
+    <section class="page-title reveal">
+      <h1>Projetos em Destaque</h1>
+      <p class="muted">Projetos que mostram minha evolução prática</p>
     </section>
+
+    <section class="projects-grid reveal">
+      <article class="project-card">
+        <h3>SOS Maricá — Chatbot IA</h3>
+        <p>Assistente virtual com Python e Gemini API para facilitar acesso a serviços públicos.</p>
+        <p class="tech">Python • Gemini API • RAG</p>
+        <div class="project-actions"><a href="#" class="badge badge--demo" target="_blank">Ver demo</a></div>
+      </article>
+
+      <article class="project-card">
+        <h3>API CADPREV — Dados Públicos</h3>
+        <p>API em Python que consome dados CADPREV e gera painéis para análise pública.</p>
+        <p class="tech">Python • API • Visualização de Dados</p>
+        <div class="project-actions"><a href="#" class="badge badge--repo" target="_blank">Código em repositório</a></div>
+      </article>
+
+      <article class="project-card">
+        <h3>Cooperativa de Tecnologia</h3>
+        <p>Criação de cooperativa de TI para desenvolvimento colaborativo. <em>Em construção</em>.</p>
+        <p class="tech">Cooperação • Empreendedorismo • TI</p>
+        <div class="project-actions"><span class="badge badge--building">Em construção</span></div>
+      </article>
+    </section>
+
+    <p class="note reveal">Este portfólio representa minha evolução como estudante.</p>
   </main>
 
   <footer class="site-footer" role="contentinfo">
     <div class="container">
-      <span>© 2025 Lorrane Alves Passos</span>
-      <span class="socials social-links">
+      <div>© 2025 Lorrane Alves Passos</div>
+      <div class="socials social-links">
         <a class="social-link" href="https://github.com/LorraneAP32" target="_blank" aria-label="GitHub" title="GitHub">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A12 12 0 0 0 0 12.6c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.6-1.5-1.3-1.9-1.3-1.9-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.3.8 1.2 1.4.4.3.8.3 1.2.2.1-.7.4-1.3.7-1.6-2.7-.3-5.6-1.4-5.6-6.1 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.8 5 18.9 5.3 18.9 5.3c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.9 5.8-5.6 6.1.4.3.8 1 .8 2v3c0 .3.2.6.8.5A12.1 12.1 0 0 0 24 12.6C24 5.8 18.6.5 12 .5Z"/></svg>
         </a>
-      </span>
+      </div>
     </div>
   </footer>
 
   <script src="js/script.js"></script>
 </body>
 </html>
-
